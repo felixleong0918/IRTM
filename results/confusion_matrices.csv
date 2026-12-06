@@ -1,0 +1,289 @@
+ticker,subset,method,true,pred,count
+SPY,all,Majority,down,down,210
+SPY,all,Majority,down,flat,0
+SPY,all,Majority,down,up,0
+SPY,all,Majority,flat,down,528
+SPY,all,Majority,flat,flat,0
+SPY,all,Majority,flat,up,0
+SPY,all,Majority,up,down,500
+SPY,all,Majority,up,flat,0
+SPY,all,Majority,up,up,0
+SPY,all,FinBERT,down,down,90
+SPY,all,FinBERT,down,flat,103
+SPY,all,FinBERT,down,up,17
+SPY,all,FinBERT,flat,down,286
+SPY,all,FinBERT,flat,flat,221
+SPY,all,FinBERT,flat,up,21
+SPY,all,FinBERT,up,down,339
+SPY,all,FinBERT,up,flat,142
+SPY,all,FinBERT,up,up,19
+SPY,all,SVM unigram,down,down,111
+SPY,all,SVM unigram,down,flat,24
+SPY,all,SVM unigram,down,up,75
+SPY,all,SVM unigram,flat,down,296
+SPY,all,SVM unigram,flat,flat,58
+SPY,all,SVM unigram,flat,up,174
+SPY,all,SVM unigram,up,down,362
+SPY,all,SVM unigram,up,flat,41
+SPY,all,SVM unigram,up,up,97
+SPY,all,SVM uni+bigram,down,down,103
+SPY,all,SVM uni+bigram,down,flat,22
+SPY,all,SVM uni+bigram,down,up,85
+SPY,all,SVM uni+bigram,flat,down,289
+SPY,all,SVM uni+bigram,flat,flat,52
+SPY,all,SVM uni+bigram,flat,up,187
+SPY,all,SVM uni+bigram,up,down,351
+SPY,all,SVM uni+bigram,up,flat,43
+SPY,all,SVM uni+bigram,up,up,106
+SPY,intraday,Majority,down,down,94
+SPY,intraday,Majority,down,flat,0
+SPY,intraday,Majority,down,up,0
+SPY,intraday,Majority,flat,down,82
+SPY,intraday,Majority,flat,flat,0
+SPY,intraday,Majority,flat,up,0
+SPY,intraday,Majority,up,down,54
+SPY,intraday,Majority,up,flat,0
+SPY,intraday,Majority,up,up,0
+SPY,intraday,FinBERT,down,down,46
+SPY,intraday,FinBERT,down,flat,41
+SPY,intraday,FinBERT,down,up,7
+SPY,intraday,FinBERT,flat,down,20
+SPY,intraday,FinBERT,flat,flat,61
+SPY,intraday,FinBERT,flat,up,1
+SPY,intraday,FinBERT,up,down,18
+SPY,intraday,FinBERT,up,flat,34
+SPY,intraday,FinBERT,up,up,2
+SPY,intraday,SVM unigram,down,down,56
+SPY,intraday,SVM unigram,down,flat,6
+SPY,intraday,SVM unigram,down,up,32
+SPY,intraday,SVM unigram,flat,down,21
+SPY,intraday,SVM unigram,flat,flat,9
+SPY,intraday,SVM unigram,flat,up,52
+SPY,intraday,SVM unigram,up,down,20
+SPY,intraday,SVM unigram,up,flat,10
+SPY,intraday,SVM unigram,up,up,24
+SPY,intraday,SVM uni+bigram,down,down,53
+SPY,intraday,SVM uni+bigram,down,flat,7
+SPY,intraday,SVM uni+bigram,down,up,34
+SPY,intraday,SVM uni+bigram,flat,down,21
+SPY,intraday,SVM uni+bigram,flat,flat,7
+SPY,intraday,SVM uni+bigram,flat,up,54
+SPY,intraday,SVM uni+bigram,up,down,14
+SPY,intraday,SVM uni+bigram,up,flat,11
+SPY,intraday,SVM uni+bigram,up,up,29
+SPY,offhours,Majority,down,down,116
+SPY,offhours,Majority,down,flat,0
+SPY,offhours,Majority,down,up,0
+SPY,offhours,Majority,flat,down,446
+SPY,offhours,Majority,flat,flat,0
+SPY,offhours,Majority,flat,up,0
+SPY,offhours,Majority,up,down,446
+SPY,offhours,Majority,up,flat,0
+SPY,offhours,Majority,up,up,0
+SPY,offhours,FinBERT,down,down,44
+SPY,offhours,FinBERT,down,flat,62
+SPY,offhours,FinBERT,down,up,10
+SPY,offhours,FinBERT,flat,down,266
+SPY,offhours,FinBERT,flat,flat,160
+SPY,offhours,FinBERT,flat,up,20
+SPY,offhours,FinBERT,up,down,321
+SPY,offhours,FinBERT,up,flat,108
+SPY,offhours,FinBERT,up,up,17
+SPY,offhours,SVM unigram,down,down,55
+SPY,offhours,SVM unigram,down,flat,18
+SPY,offhours,SVM unigram,down,up,43
+SPY,offhours,SVM unigram,flat,down,275
+SPY,offhours,SVM unigram,flat,flat,49
+SPY,offhours,SVM unigram,flat,up,122
+SPY,offhours,SVM unigram,up,down,342
+SPY,offhours,SVM unigram,up,flat,31
+SPY,offhours,SVM unigram,up,up,73
+SPY,offhours,SVM uni+bigram,down,down,50
+SPY,offhours,SVM uni+bigram,down,flat,15
+SPY,offhours,SVM uni+bigram,down,up,51
+SPY,offhours,SVM uni+bigram,flat,down,268
+SPY,offhours,SVM uni+bigram,flat,flat,45
+SPY,offhours,SVM uni+bigram,flat,up,133
+SPY,offhours,SVM uni+bigram,up,down,337
+SPY,offhours,SVM uni+bigram,up,flat,32
+SPY,offhours,SVM uni+bigram,up,up,77
+SPY,has_text,Majority,down,down,142
+SPY,has_text,Majority,down,flat,0
+SPY,has_text,Majority,down,up,0
+SPY,has_text,Majority,flat,down,299
+SPY,has_text,Majority,flat,flat,0
+SPY,has_text,Majority,flat,up,0
+SPY,has_text,Majority,up,down,213
+SPY,has_text,Majority,up,flat,0
+SPY,has_text,Majority,up,up,0
+SPY,has_text,FinBERT,down,down,22
+SPY,has_text,FinBERT,down,flat,103
+SPY,has_text,FinBERT,down,up,17
+SPY,has_text,FinBERT,flat,down,57
+SPY,has_text,FinBERT,flat,flat,221
+SPY,has_text,FinBERT,flat,up,21
+SPY,has_text,FinBERT,up,down,52
+SPY,has_text,FinBERT,up,flat,142
+SPY,has_text,FinBERT,up,up,19
+SPY,has_text,SVM unigram,down,down,43
+SPY,has_text,SVM unigram,down,flat,24
+SPY,has_text,SVM unigram,down,up,75
+SPY,has_text,SVM unigram,flat,down,67
+SPY,has_text,SVM unigram,flat,flat,58
+SPY,has_text,SVM unigram,flat,up,174
+SPY,has_text,SVM unigram,up,down,75
+SPY,has_text,SVM unigram,up,flat,41
+SPY,has_text,SVM unigram,up,up,97
+SPY,has_text,SVM uni+bigram,down,down,35
+SPY,has_text,SVM uni+bigram,down,flat,22
+SPY,has_text,SVM uni+bigram,down,up,85
+SPY,has_text,SVM uni+bigram,flat,down,60
+SPY,has_text,SVM uni+bigram,flat,flat,52
+SPY,has_text,SVM uni+bigram,flat,up,187
+SPY,has_text,SVM uni+bigram,up,down,64
+SPY,has_text,SVM uni+bigram,up,flat,43
+SPY,has_text,SVM uni+bigram,up,up,106
+QQQ,all,Majority,down,down,293
+QQQ,all,Majority,down,flat,0
+QQQ,all,Majority,down,up,0
+QQQ,all,Majority,flat,down,293
+QQQ,all,Majority,flat,flat,0
+QQQ,all,Majority,flat,up,0
+QQQ,all,Majority,up,down,652
+QQQ,all,Majority,up,flat,0
+QQQ,all,Majority,up,up,0
+QQQ,all,FinBERT,down,down,138
+QQQ,all,FinBERT,down,flat,131
+QQQ,all,FinBERT,down,up,24
+QQQ,all,FinBERT,flat,down,191
+QQQ,all,FinBERT,flat,flat,89
+QQQ,all,FinBERT,flat,up,13
+QQQ,all,FinBERT,up,down,386
+QQQ,all,FinBERT,up,flat,246
+QQQ,all,FinBERT,up,up,20
+QQQ,all,SVM unigram,down,down,103
+QQQ,all,SVM unigram,down,flat,0
+QQQ,all,SVM unigram,down,up,190
+QQQ,all,SVM unigram,flat,down,159
+QQQ,all,SVM unigram,flat,flat,0
+QQQ,all,SVM unigram,flat,up,134
+QQQ,all,SVM unigram,up,down,322
+QQQ,all,SVM unigram,up,flat,0
+QQQ,all,SVM unigram,up,up,330
+QQQ,all,SVM uni+bigram,down,down,103
+QQQ,all,SVM uni+bigram,down,flat,0
+QQQ,all,SVM uni+bigram,down,up,190
+QQQ,all,SVM uni+bigram,flat,down,159
+QQQ,all,SVM uni+bigram,flat,flat,0
+QQQ,all,SVM uni+bigram,flat,up,134
+QQQ,all,SVM uni+bigram,up,down,322
+QQQ,all,SVM uni+bigram,up,flat,0
+QQQ,all,SVM uni+bigram,up,up,330
+QQQ,intraday,Majority,down,down,103
+QQQ,intraday,Majority,down,flat,0
+QQQ,intraday,Majority,down,up,0
+QQQ,intraday,Majority,flat,down,51
+QQQ,intraday,Majority,flat,flat,0
+QQQ,intraday,Majority,flat,up,0
+QQQ,intraday,Majority,up,down,76
+QQQ,intraday,Majority,up,flat,0
+QQQ,intraday,Majority,up,up,0
+QQQ,intraday,FinBERT,down,down,46
+QQQ,intraday,FinBERT,down,flat,49
+QQQ,intraday,FinBERT,down,up,8
+QQQ,intraday,FinBERT,flat,down,19
+QQQ,intraday,FinBERT,flat,flat,31
+QQQ,intraday,FinBERT,flat,up,1
+QQQ,intraday,FinBERT,up,down,19
+QQQ,intraday,FinBERT,up,flat,56
+QQQ,intraday,FinBERT,up,up,1
+QQQ,intraday,SVM unigram,down,down,37
+QQQ,intraday,SVM unigram,down,flat,0
+QQQ,intraday,SVM unigram,down,up,66
+QQQ,intraday,SVM unigram,flat,down,10
+QQQ,intraday,SVM unigram,flat,flat,0
+QQQ,intraday,SVM unigram,flat,up,41
+QQQ,intraday,SVM unigram,up,down,7
+QQQ,intraday,SVM unigram,up,flat,0
+QQQ,intraday,SVM unigram,up,up,69
+QQQ,intraday,SVM uni+bigram,down,down,37
+QQQ,intraday,SVM uni+bigram,down,flat,0
+QQQ,intraday,SVM uni+bigram,down,up,66
+QQQ,intraday,SVM uni+bigram,flat,down,10
+QQQ,intraday,SVM uni+bigram,flat,flat,0
+QQQ,intraday,SVM uni+bigram,flat,up,41
+QQQ,intraday,SVM uni+bigram,up,down,7
+QQQ,intraday,SVM uni+bigram,up,flat,0
+QQQ,intraday,SVM uni+bigram,up,up,69
+QQQ,offhours,Majority,down,down,190
+QQQ,offhours,Majority,down,flat,0
+QQQ,offhours,Majority,down,up,0
+QQQ,offhours,Majority,flat,down,242
+QQQ,offhours,Majority,flat,flat,0
+QQQ,offhours,Majority,flat,up,0
+QQQ,offhours,Majority,up,down,576
+QQQ,offhours,Majority,up,flat,0
+QQQ,offhours,Majority,up,up,0
+QQQ,offhours,FinBERT,down,down,92
+QQQ,offhours,FinBERT,down,flat,82
+QQQ,offhours,FinBERT,down,up,16
+QQQ,offhours,FinBERT,flat,down,172
+QQQ,offhours,FinBERT,flat,flat,58
+QQQ,offhours,FinBERT,flat,up,12
+QQQ,offhours,FinBERT,up,down,367
+QQQ,offhours,FinBERT,up,flat,190
+QQQ,offhours,FinBERT,up,up,19
+QQQ,offhours,SVM unigram,down,down,66
+QQQ,offhours,SVM unigram,down,flat,0
+QQQ,offhours,SVM unigram,down,up,124
+QQQ,offhours,SVM unigram,flat,down,149
+QQQ,offhours,SVM unigram,flat,flat,0
+QQQ,offhours,SVM unigram,flat,up,93
+QQQ,offhours,SVM unigram,up,down,315
+QQQ,offhours,SVM unigram,up,flat,0
+QQQ,offhours,SVM unigram,up,up,261
+QQQ,offhours,SVM uni+bigram,down,down,66
+QQQ,offhours,SVM uni+bigram,down,flat,0
+QQQ,offhours,SVM uni+bigram,down,up,124
+QQQ,offhours,SVM uni+bigram,flat,down,149
+QQQ,offhours,SVM uni+bigram,flat,flat,0
+QQQ,offhours,SVM uni+bigram,flat,up,93
+QQQ,offhours,SVM uni+bigram,up,down,315
+QQQ,offhours,SVM uni+bigram,up,flat,0
+QQQ,offhours,SVM uni+bigram,up,up,261
+QQQ,has_text,Majority,down,down,190
+QQQ,has_text,Majority,down,flat,0
+QQQ,has_text,Majority,down,up,0
+QQQ,has_text,Majority,flat,down,134
+QQQ,has_text,Majority,flat,flat,0
+QQQ,has_text,Majority,flat,up,0
+QQQ,has_text,Majority,up,down,330
+QQQ,has_text,Majority,up,flat,0
+QQQ,has_text,Majority,up,up,0
+QQQ,has_text,FinBERT,down,down,35
+QQQ,has_text,FinBERT,down,flat,131
+QQQ,has_text,FinBERT,down,up,24
+QQQ,has_text,FinBERT,flat,down,32
+QQQ,has_text,FinBERT,flat,flat,89
+QQQ,has_text,FinBERT,flat,up,13
+QQQ,has_text,FinBERT,up,down,64
+QQQ,has_text,FinBERT,up,flat,246
+QQQ,has_text,FinBERT,up,up,20
+QQQ,has_text,SVM unigram,down,down,0
+QQQ,has_text,SVM unigram,down,flat,0
+QQQ,has_text,SVM unigram,down,up,190
+QQQ,has_text,SVM unigram,flat,down,0
+QQQ,has_text,SVM unigram,flat,flat,0
+QQQ,has_text,SVM unigram,flat,up,134
+QQQ,has_text,SVM unigram,up,down,0
+QQQ,has_text,SVM unigram,up,flat,0
+QQQ,has_text,SVM unigram,up,up,330
+QQQ,has_text,SVM uni+bigram,down,down,0
+QQQ,has_text,SVM uni+bigram,down,flat,0
+QQQ,has_text,SVM uni+bigram,down,up,190
+QQQ,has_text,SVM uni+bigram,flat,down,0
+QQQ,has_text,SVM uni+bigram,flat,flat,0
+QQQ,has_text,SVM uni+bigram,flat,up,134
+QQQ,has_text,SVM uni+bigram,up,down,0
+QQQ,has_text,SVM uni+bigram,up,flat,0
+QQQ,has_text,SVM uni+bigram,up,up,330

@@ -1,0 +1,11 @@
+# Versions used for the reported run (Python 3.13). Newer versions should also work.
+pandas==3.0.5
+numpy==2.5.3
+pyarrow==26.0.1
+scikit-learn==1.9.1
+pandas_market_calendars==5.6.1
+requests==2.34.2
+matplotlib==3.11.2
+torch==2.15.0          # step 5 (FinBERT) only; CPU build is enough
+transformers==5.23.0   # step 5 (FinBERT) only
+playwright==1.63.0     # step 9 (PDF report) only; then run: playwright install chromium

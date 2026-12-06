@@ -1,0 +1,241 @@
+ticker,ngram,label,rank,term,weight
+SPY,unigram,down,1,elon,0.6127320169877704
+SPY,unigram,down,2,lawfare,0.5414704045707637
+SPY,unigram,down,3,any,0.5042199108204946
+SPY,unigram,down,4,canada,0.45206103803571124
+SPY,unigram,down,5,business,0.42133688114259427
+SPY,unigram,down,6,gulf,0.40699044627687103
+SPY,unigram,down,7,panicans,0.4003205615407068
+SPY,unigram,down,8,century,0.3973852748063289
+SPY,unigram,down,9,donald,0.3950041727328422
+SPY,unigram,down,10,cook,0.38378203673701794
+SPY,unigram,down,11,after,0.38018839102753177
+SPY,unigram,down,12,going,0.3799159385156899
+SPY,unigram,down,13,do,0.3715532974343535
+SPY,unigram,down,14,weak,0.3617714471753161
+SPY,unigram,down,15,senate,0.34641569686534546
+SPY,unigram,down,16,watch,0.33666092009174176
+SPY,unigram,down,17,cannot,0.32827796821086763
+SPY,unigram,down,18,randy,0.32783722240644236
+SPY,unigram,down,19,safety,0.3226837506318872
+SPY,unigram,down,20,from,0.32145323090213535
+SPY,unigram,flat,1,state,0.727314847364666
+SPY,unigram,flat,2,party,0.5769151061470763
+SPY,unigram,flat,3,how,0.5622355371350869
+SPY,unigram,flat,4,years,0.5125523370039098
+SPY,unigram,flat,5,djt,0.5073269474483612
+SPY,unigram,flat,6,attention,0.5006158020114058
+SPY,unigram,flat,7,carolina,0.49536581703172905
+SPY,unigram,flat,8,you,0.4805767546759031
+SPY,unigram,flat,9,warren,0.4787983996982452
+SPY,unigram,flat,10,months,0.4649111243641847
+SPY,unigram,flat,11,deficit,0.4594132751370199
+SPY,unigram,flat,12,hope,0.45118278747610724
+SPY,unigram,flat,13,august,0.4468594185722189
+SPY,unigram,flat,14,matter,0.43857119845508125
+SPY,unigram,flat,15,difference,0.4256573935128641
+SPY,unigram,flat,16,insurrectionists,0.4234776008214831
+SPY,unigram,flat,17,president,0.42206258690730464
+SPY,unigram,flat,18,year,0.4214886337048211
+SPY,unigram,flat,19,ever,0.41699879916723
+SPY,unigram,flat,20,had,0.41449355277795186
+SPY,unigram,up,1,was,0.46845214795090984
+SPY,unigram,up,2,the,0.4433573907244686
+SPY,unigram,up,3,tiktok,0.43277792881172183
+SPY,unigram,up,4,all,0.4132629492595031
+SPY,unigram,up,5,come,0.40487257817318245
+SPY,unigram,up,6,election,0.4036824688603079
+SPY,unigram,up,7,iran,0.4000970924924582
+SPY,unigram,up,8,two,0.3544115036792203
+SPY,unigram,up,9,time,0.3497140325325652
+SPY,unigram,up,10,happy,0.34899926378745333
+SPY,unigram,up,11,let,0.3384233123546222
+SPY,unigram,up,12,order,0.33651849698120206
+SPY,unigram,up,13,stop,0.32944921304634456
+SPY,unigram,up,14,good,0.32759714652516486
+SPY,unigram,up,15,why,0.32649226682357047
+SPY,unigram,up,16,today,0.32194741089304796
+SPY,unigram,up,17,week,0.31427924881758895
+SPY,unigram,up,18,prices,0.31282330460193647
+SPY,unigram,up,19,scott,0.3032221567863124
+SPY,unigram,up,20,usa,0.30311814892137173
+SPY,unigram+bigram,down,1,elon,0.5173761799419903
+SPY,unigram+bigram,down,2,of america,0.37278321117473295
+SPY,unigram+bigram,down,3,lawfare,0.3663832331873912
+SPY,unigram+bigram,down,4,canada,0.3663274869239334
+SPY,unigram+bigram,down,5,any,0.3495829475502597
+SPY,unigram+bigram,down,6,after,0.3289486915897329
+SPY,unigram+bigram,down,7,me live,0.314278813653492
+SPY,unigram+bigram,down,8,from,0.30827374341182157
+SPY,unigram+bigram,down,9,tariffs,0.3073810167964994
+SPY,unigram+bigram,down,10,donald,0.30695386754283305
+SPY,unigram+bigram,down,11,business,0.30395396038450423
+SPY,unigram+bigram,down,12,cook,0.2885795905503993
+SPY,unigram+bigram,down,13,watch,0.2808009996325773
+SPY,unigram+bigram,down,14,going,0.27762666018872084
+SPY,unigram+bigram,down,15,gulf,0.27322430476552895
+SPY,unigram+bigram,down,16,gulf of,0.27322430476552895
+SPY,unigram+bigram,down,17,you elon,0.26997072511283365
+SPY,unigram+bigram,down,18,donald trump,0.2669242425666219
+SPY,unigram+bigram,down,19,administration,0.2592881575327274
+SPY,unigram+bigram,down,20,weak,0.25585026443880104
+SPY,unigram+bigram,flat,1,president djt,0.8109545134404695
+SPY,unigram+bigram,flat,2,state,0.5083191001509081
+SPY,unigram+bigram,flat,3,you,0.48171268983507615
+SPY,unigram+bigram,flat,4,how,0.4250238405698395
+SPY,unigram+bigram,flat,5,party,0.4106484269294045
+SPY,unigram+bigram,flat,6,years,0.3948270841351115
+SPY,unigram+bigram,flat,7,ever,0.3885498476581702
+SPY,unigram+bigram,flat,8,insurrectionists,0.3652780373215536
+SPY,unigram+bigram,flat,9,djt,0.35349413475025043
+SPY,unigram+bigram,flat,10,warren,0.3428534144001446
+SPY,unigram+bigram,flat,11,months,0.3376697763557045
+SPY,unigram+bigram,flat,12,his,0.3354288620399475
+SPY,unigram+bigram,flat,13,carolina,0.3323477319178639
+SPY,unigram+bigram,flat,14,deficit,0.31124433615569763
+SPY,unigram+bigram,flat,15,hope,0.3109177389006707
+SPY,unigram+bigram,flat,16,august first,0.30909432257486835
+SPY,unigram+bigram,flat,17,so,0.30805064398344434
+SPY,unigram+bigram,flat,18,year,0.3042202451864711
+SPY,unigram+bigram,flat,19,just,0.29917668646162204
+SPY,unigram+bigram,flat,20,president,0.296457820291477
+SPY,unigram+bigram,up,1,was,0.3828587253066452
+SPY,unigram+bigram,up,2,the,0.3747984734249777
+SPY,unigram+bigram,up,3,all,0.3355324905735871
+SPY,unigram+bigram,up,4,tiktok,0.3125162446407163
+SPY,unigram+bigram,up,5,to all,0.3083468118391745
+SPY,unigram+bigram,up,6,come,0.29836305289603665
+SPY,unigram+bigram,up,7,good,0.2913431730937274
+SPY,unigram+bigram,up,8,election,0.29014578698259924
+SPY,unigram+bigram,up,9,iran,0.28061247822675156
+SPY,unigram+bigram,up,10,two,0.2627790946121706
+SPY,unigram+bigram,up,11,day,0.2560277068050932
+SPY,unigram+bigram,up,12,happy,0.2536066708496747
+SPY,unigram+bigram,up,13,to have,0.24621163479170186
+SPY,unigram+bigram,up,14,today,0.24537308944987465
+SPY,unigram+bigram,up,15,why,0.24247357248236637
+SPY,unigram+bigram,up,16,scott,0.24031502466476212
+SPY,unigram+bigram,up,17,israel,0.23916741821863213
+SPY,unigram+bigram,up,18,what great,0.23549330041573002
+SPY,unigram+bigram,up,19,for the,0.23194700881947555
+SPY,unigram+bigram,up,20,time,0.23132968386884017
+QQQ,unigram,down,1,elon,0.007659691418123056
+QQQ,unigram,down,2,lawfare,0.006192898484597658
+QQQ,unigram,down,3,business,0.0053674717235993735
+QQQ,unigram,down,4,gulf,0.005338164840622173
+QQQ,unigram,down,5,davis,0.004991785383515389
+QQQ,unigram,down,6,hanson,0.004991785383515389
+QQQ,unigram,down,7,victor,0.004991785383515389
+QQQ,unigram,down,8,there,0.004638070829492464
+QQQ,unigram,down,9,high,0.004507496936630739
+QQQ,unigram,down,10,free,0.004389546528249259
+QQQ,unigram,down,11,fox,0.004333391158515839
+QQQ,unigram,down,12,panicans,0.004307527657549666
+QQQ,unigram,down,13,randy,0.004101130332943353
+QQQ,unigram,down,14,tariffs,0.004091032169160955
+QQQ,unigram,down,15,me,0.004054540677547098
+QQQ,unigram,down,16,businesses,0.003956037732866477
+QQQ,unigram,down,17,cook,0.0038971166974018185
+QQQ,unigram,down,18,sean,0.003896743159606414
+QQQ,unigram,down,19,watch,0.003813140323535892
+QQQ,unigram,down,20,interviewed,0.003766351837092775
+QQQ,unigram,flat,1,dollars,0.011480837821128607
+QQQ,unigram,flat,2,hope,0.0110380481641933
+QQQ,unigram,flat,3,trade,0.010870835276792626
+QQQ,unigram,flat,4,insurrectionists,0.009595874387201456
+QQQ,unigram,flat,5,deficit,0.00936428668147893
+QQQ,unigram,flat,6,china,0.009255474618163255
+QQQ,unigram,flat,7,state,0.009072895744875867
+QQQ,unigram,flat,8,reciprocal,0.008897304495121907
+QQQ,unigram,flat,9,august,0.008852805667441989
+QQQ,unigram,flat,10,months,0.008694116438611534
+QQQ,unigram,flat,11,ai,0.007664547850664878
+QQQ,unigram,flat,12,six,0.007658120837061229
+QQQ,unigram,flat,13,than,0.007639696068792565
+QQQ,unigram,flat,14,intel,0.007389050054238542
+QQQ,unigram,flat,15,card,0.007256209312623343
+QQQ,unigram,flat,16,epstein,0.007086973886581582
+QQQ,unigram,flat,17,commerce,0.007082964380369453
+QQQ,unigram,flat,18,billion,0.006877672507906393
+QQQ,unigram,flat,19,avoid,0.006762169180458966
+QQQ,unigram,flat,20,army,0.006724694835479316
+QQQ,unigram,up,1,iran,0.006229623777990038
+QQQ,unigram,up,2,make,0.006228732074093568
+QQQ,unigram,up,3,maga,0.006084257982591727
+QQQ,unigram,up,4,tiktok,0.005480610861000415
+QQQ,unigram,up,5,so,0.005417729242665808
+QQQ,unigram,up,6,again,0.005363004764242323
+QQQ,unigram,up,7,today,0.005065944383657096
+QQQ,unigram,up,8,law,0.004860437984987103
+QQQ,unigram,up,9,scott,0.004795356762263581
+QQQ,unigram,up,10,god,0.004627781671542738
+QQQ,unigram,up,11,you,0.004547474192997182
+QQQ,unigram,up,12,alabama,0.004271861602630242
+QQQ,unigram,up,13,re,0.004220887009762846
+QQQ,unigram,up,14,prices,0.004140232146614224
+QQQ,unigram,up,15,secure,0.0038430050558171175
+QQQ,unigram,up,16,election,0.003815801852456269
+QQQ,unigram,up,17,years,0.003785071956041014
+QQQ,unigram,up,18,record,0.0037632314342115948
+QQQ,unigram,up,19,signs,0.003686021299416578
+QQQ,unigram,up,20,great,0.003681044317645785
+QQQ,unigram+bigram,down,1,elon,0.005749803831530358
+QQQ,unigram+bigram,down,2,of america,0.004403491045214631
+QQQ,unigram+bigram,down,3,on fox,0.003950409041031654
+QQQ,unigram+bigram,down,4,lawfare,0.0038763789923809246
+QQQ,unigram+bigram,down,5,me live,0.003691657887535122
+QQQ,unigram+bigram,down,6,gulf,0.0036658434652756667
+QQQ,unigram+bigram,down,7,gulf of,0.0036658434652756667
+QQQ,unigram+bigram,down,8,business,0.003557665954239859
+QQQ,unigram+bigram,down,9,tariffs,0.00354743798629408
+QQQ,unigram+bigram,down,10,victor davis,0.0033349712079182286
+QQQ,unigram+bigram,down,11,victor,0.0033349712079182286
+QQQ,unigram+bigram,down,12,davis hanson,0.0033349712079182286
+QQQ,unigram+bigram,down,13,hanson,0.0033349712079182286
+QQQ,unigram+bigram,down,14,davis,0.0033349712079182286
+QQQ,unigram+bigram,down,15,high,0.003284004304471843
+QQQ,unigram+bigram,down,16,free,0.0030966209252125437
+QQQ,unigram+bigram,down,17,randy,0.002969688810850308
+QQQ,unigram+bigram,down,18,cook,0.00289147395977374
+QQQ,unigram+bigram,down,19,president djt,0.0028409815215083975
+QQQ,unigram+bigram,down,20,after,0.002798471896381024
+QQQ,unigram+bigram,flat,1,dollars,0.008224220608772688
+QQQ,unigram+bigram,flat,2,insurrectionists,0.008131727056563495
+QQQ,unigram+bigram,flat,3,hope,0.007084439060151411
+QQQ,unigram+bigram,flat,4,trade,0.006573292925468974
+QQQ,unigram+bigram,flat,5,august first,0.006426902166921167
+QQQ,unigram+bigram,flat,6,intel,0.006259268710388985
+QQQ,unigram+bigram,flat,7,reciprocal,0.006188206042474836
+QQQ,unigram+bigram,flat,8,deficit,0.006157824591118096
+QQQ,unigram+bigram,flat,9,state,0.00597300357121252
+QQQ,unigram+bigram,flat,10,ai,0.005908371585786293
+QQQ,unigram+bigram,flat,11,six months,0.005772779629323158
+QQQ,unigram+bigram,flat,12,china,0.005519446654789805
+QQQ,unigram+bigram,flat,13,august,0.00551437893099244
+QQQ,unigram+bigram,flat,14,months,0.005463177300660438
+QQQ,unigram+bigram,flat,15,melaniatrump,0.0054423458332549315
+QQQ,unigram+bigram,flat,16,billion,0.005405283839908226
+QQQ,unigram+bigram,flat,17,trade deficit,0.0052933198335196685
+QQQ,unigram+bigram,flat,18,district in,0.005193730259357412
+QQQ,unigram+bigram,flat,19,as president,0.005133714132550993
+QQQ,unigram+bigram,flat,20,than,0.0051092739359504275
+QQQ,unigram+bigram,up,1,great again,0.005881101139844946
+QQQ,unigram+bigram,up,2,america great,0.005376385541222873
+QQQ,unigram+bigram,up,3,make america,0.004431070523419551
+QQQ,unigram+bigram,up,4,maga,0.004035019962414025
+QQQ,unigram+bigram,up,5,iran,0.0038389169927052617
+QQQ,unigram+bigram,up,6,make,0.0037990819153712794
+QQQ,unigram+bigram,up,7,tiktok,0.0037495163311775464
+QQQ,unigram+bigram,up,8,scott,0.003379085759509916
+QQQ,unigram+bigram,up,9,today,0.003284756678454759
+QQQ,unigram+bigram,up,10,to all,0.003250644390337252
+QQQ,unigram+bigram,up,11,again,0.0032246536943639015
+QQQ,unigram+bigram,up,12,law,0.0031538825611119423
+QQQ,unigram+bigram,up,13,endorsement for,0.00299721940001952
+QQQ,unigram+bigram,up,14,so,0.002994493041321974
+QQQ,unigram+bigram,up,15,god,0.0029131549827123592
+QQQ,unigram+bigram,up,16,for re,0.0029108343293868535
+QQQ,unigram+bigram,up,17,alabama,0.0027803687528796636
+QQQ,unigram+bigram,up,18,you,0.0027748595210781036
+QQQ,unigram+bigram,up,19,trump signs,0.0026966925064536022
+QQQ,unigram+bigram,up,20,is on,0.0026915031489315724

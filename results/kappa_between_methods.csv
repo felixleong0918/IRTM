@@ -1,0 +1,7 @@
+ticker,method_a,method_b,n_posts,kappa,raw_agreement,classes_predicted_a,classes_predicted_b
+SPY,FinBERT,SVM unigram,654,0.012311566255464257,0.24617737003058104,3,3
+SPY,FinBERT,SVM uni+bigram,654,0.015497900664713793,0.23853211009174313,3,3
+SPY,SVM unigram,SVM uni+bigram,654,0.7132054898428426,0.8302752293577982,3,3
+QQQ,FinBERT,SVM unigram,654,0.0,0.0871559633027523,3,1
+QQQ,FinBERT,SVM uni+bigram,654,0.0,0.0871559633027523,3,1
+QQQ,SVM unigram,SVM uni+bigram,654,,1.0,1,1
